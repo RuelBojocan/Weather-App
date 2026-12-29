@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="./leaflet/dist/leaflet.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main id="main-section">
+
+        <section id="weather-section">
+
+            <div id="weather-main">
+                <p class="location-label">CURRENT LOCATION</p>
+                
+                <h2 id="weather-place"></h2>
+
+                <h1 id="weather-temperature"></h1>
+
+                <h2 id="weather-description"></h2>
+
+                <h3 id="weather-feels-like"></h3>
+            </div>
+
+            <div id="weather-details">
+
+                <div class="weather-card">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity"></h3>
+                </div>
+
+                <div class="weather-card">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind-speed"></h3>
+                </div>
+
+                <div class="weather-card">
+                    <span>◉</span>
+                    <p>Pressure</p>
+                    <h3 id="pressure"></h3>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌅</span>
+                    <p>Sunrise</p>
+                    <h3 id="sunrise"></h3>
+                </div>
+
+                <div class="weather-card">
+                    <span>🌇</span>
+                    <p>Sunset</p>
+                    <h3 id="sunset"></h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="map-section">
+
+            <div id="map-header">
+                <h2>Select Location</h2>
+                <p>Click anywhere on the map to check the weather.</p>
+            </div>
+
+            <div id="map"></div>
+
+            <div id="coordinates">
+                <p>Latitude: <span id="lat"></span></p>
+                <p>Longitude: <span id="lon"></span></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./leaflet/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+
+</body>
+
+</html>
