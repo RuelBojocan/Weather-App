@@ -52,7 +52,7 @@ async function getWeather(lat, lon) {
         feelsLike.textContent = "";
 
         const response = await fetch(
-            `http://192.168.1.208:3000/api/weather?lat=${lat}&lon=${lon}`
+            `/api/weather?lat=${lat}&lon=${lon}`
         );
 
         if (!response.ok) {
